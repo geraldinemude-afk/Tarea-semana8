@@ -1,0 +1,3 @@
+Crear contraseñas seguras con caracteres especiales
+Guardar las contraseñas en lugares seguros, privados y cifrados.
+Entrar a sitios seguros 

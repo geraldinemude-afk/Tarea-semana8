@@ -1,0 +1,10 @@
+¿Por qué la seguridad digital es importante para proteger plataformas tecnológicas que usan comunidades o procesos participativos?
+Es necesaria porque las organizaciones comunitarias tienden a registrar mucha información
+todo el tiempo, ya que se conoce y se accede a información de muchos y muchas
+beneficiarias. Entonces, al tneer toda esta información es necesario
+manejar una seguridad digital que permita tener de forma segura información
+sensible y que es información también ajena y que le están confiando de forma
+segura a la organización comunitaria que accede a ella.
+Es importante por eso protegerla, porque si no hay seguridad digital, esta
+información puede llegar a manos escrupulosas que no le den manejo y pongan en 
+riesgo a las personas dueñas de esos datos.

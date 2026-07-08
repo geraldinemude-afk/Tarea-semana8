@@ -1,0 +1,5 @@
+Limitar el acceso a plataformas con información sensible.
+Crear correos institucionales.
+No compartir contraseñas a terceros.
+Acceder a información privada solo con conexiones seguras.
+No compartir información personal y privada.
